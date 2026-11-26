@@ -1,0 +1,3 @@
+ccflags-y += -I$(src)/../../common
+snd-hda-codec-alc269-y := alc269.o
+obj-m += snd-hda-codec-alc269.o

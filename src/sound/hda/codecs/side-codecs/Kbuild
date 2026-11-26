@@ -1,0 +1,4 @@
+ccflags-y += -I$(src)/../../common
+snd-hda-scodec-max98390-y := max98390_hda.o max98390_hda_filters.o
+snd-hda-scodec-max98390-i2c-y := max98390_hda_i2c.o
+obj-m += snd-hda-scodec-max98390.o snd-hda-scodec-max98390-i2c.o

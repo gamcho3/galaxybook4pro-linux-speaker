@@ -1,0 +1,2 @@
+snd-soc-max98390-y := max98390.o
+obj-m += snd-soc-max98390.o

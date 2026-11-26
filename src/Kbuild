@@ -1,0 +1,6 @@
+# Top-level Kbuild for out-of-tree build (make -C /lib/modules/$(uname -r)/build M=$(PWD))
+obj-m += sound/hda/codecs/realtek/
+obj-m += sound/hda/codecs/side-codecs/
+obj-m += sound/soc/codecs/
+obj-m += drivers/platform/x86/
+obj-m += shim/
